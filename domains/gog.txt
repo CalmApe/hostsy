@@ -1,0 +1,13 @@
+# =============================================================
+# GOG: cover art, screenshots and store images
+# (game downloads, the GOG Galaxy client and gog.com are not blocked)
+# =============================================================
+images.gog-statics.com
+images-1.gog.com
+images-2.gog.com
+images-3.gog.com
+images-4.gog.com
+images-1.gog-statics.com
+images-2.gog-statics.com
+images-3.gog-statics.com
+images-4.gog-statics.com

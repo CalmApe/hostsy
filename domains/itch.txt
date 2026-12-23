@@ -1,0 +1,8 @@
+# =============================================================
+# itch.io: game covers, screenshots and banners
+# (game pages, game play and itch.io itself are not blocked)
+# =============================================================
+img.itch.zone
+v6p9d9t4.ssl.hwcdn.net
+img-1.itch.zone
+img-2.itch.zone

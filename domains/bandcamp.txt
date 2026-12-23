@@ -1,0 +1,22 @@
+# =============================================================
+# Bandcamp image servers (album covers, artist photos, merch)
+# =============================================================
+f1.bcbits.com
+f2.bcbits.com
+f3.bcbits.com
+f4.bcbits.com
+s1.bcbits.com
+s2.bcbits.com
+s3.bcbits.com
+s4.bcbits.com
+
+# =============================================================
+# Bandcamp Daily (articles with many images)
+# =============================================================
+daily.bandcamp.com
+
+# =============================================================
+# Bandcamp images and assets on the main domain
+# =============================================================
+images.bandcamp.com
+assets.bandcamp.com

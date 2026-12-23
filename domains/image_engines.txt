@@ -1,0 +1,204 @@
+# =============================
+# Image search and thumbnails
+# =============================
+
+# Google (also affects thumbnails in normal search, Shopping, etc.)
+images.google.com
+images.google.de
+images.google.at
+images.google.ch
+images.google.co.uk
+lens.google.com
+photos.google.com
+encrypted-tbn0.gstatic.com
+encrypted-tbn1.gstatic.com
+encrypted-tbn2.gstatic.com
+encrypted-tbn3.gstatic.com
+lh3.googleusercontent.com
+lh4.googleusercontent.com
+lh5.googleusercontent.com
+lh6.googleusercontent.com
+
+# Bing / Microsoft
+images.bing.com
+th.bing.com
+tse.mm.bing.net
+tse1.mm.bing.net
+tse2.mm.bing.net
+tse3.mm.bing.net
+tse4.mm.bing.net
+ts1.mm.bing.net
+ts2.mm.bing.net
+ts3.mm.bing.net
+ts4.mm.bing.net
+
+# DuckDuckGo
+external-content.duckduckgo.com
+proxy.duckduckgo.com
+
+# Yahoo, AOL, Ask
+images.search.yahoo.com
+search.yahoo.com
+s.yimg.com
+images.aol.com
+images.ask.com
+
+# Yandex, Baidu and other engines
+yandex.com
+yandex.ru
+ya.ru
+avatars.mds.yandex.net
+image.baidu.com
+images.baidu.com
+pic.sogou.com
+image.so.com
+imgs.search.brave.com
+
+# Reverse image search
+tineye.com
+
+# =============================
+# Image boards and hosting
+# =============================
+pinterest.com
+pinterest.de
+pinterest.at
+pinterest.ch
+pinterest.co.uk
+pinterest.fr
+pinterest.ca
+pin.it
+i.pinimg.com
+s.pinimg.com
+imgur.com
+i.imgur.com
+flickr.com
+live.staticflickr.com
+500px.com
+deviantart.com
+images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com
+artstation.com
+cdna.artstation.com
+cdnb.artstation.com
+behance.net
+dribbble.com
+cdn.dribbble.com
+imgbb.com
+i.ibb.co
+postimages.org
+i.postimg.cc
+imagebam.com
+imgbox.com
+images2.imgbox.com
+imageshack.com
+photobucket.com
+tinypic.com
+prnt.sc
+gyazo.com
+i.gyazo.com
+lightshot.com
+
+# =============================
+# Stock photos and wallpapers
+# =============================
+unsplash.com
+images.unsplash.com
+pexels.com
+images.pexels.com
+pixabay.com
+cdn.pixabay.com
+freepik.com
+img.freepik.com
+shutterstock.com
+gettyimages.com
+gettyimages.de
+istockphoto.com
+stock.adobe.com
+alamy.com
+stocksnap.io
+freeimages.com
+wallhaven.cc
+w.wallhaven.cc
+wallpapercave.com
+wallpaperflare.com
+wallpaperaccess.com
+
+# =============================
+# GIFs and memes
+# =============================
+giphy.com
+media.giphy.com
+media0.giphy.com
+media1.giphy.com
+media2.giphy.com
+media3.giphy.com
+media4.giphy.com
+i.giphy.com
+tenor.com
+media.tenor.com
+media1.tenor.com
+c.tenor.com
+gfycat.com
+9gag.com
+img-9gag-fun.9cache.com
+knowyourmeme.com
+i.kym-cdn.com
+imgflip.com
+i.imgflip.com
+memedroid.com
+ifunny.co
+cheezburger.com
+
+# =============================
+# Social media with many images and videos
+# =============================
+instagram.com
+cdninstagram.com
+facebook.com
+fbcdn.net
+tiktok.com
+tiktokcdn.com
+snapchat.com
+tumblr.com
+64.media.tumblr.com
+66.media.tumblr.com
+pbs.twimg.com
+video.twimg.com
+reddit.com
+old.reddit.com
+i.redd.it
+v.redd.it
+preview.redd.it
+external-preview.redd.it
+4chan.org
+boards.4chan.org
+i.4cdn.org
+vk.com
+weibo.com
+
+# =============================
+# Video thumbnails
+# =============================
+i.ytimg.com
+i1.ytimg.com
+i2.ytimg.com
+i3.ytimg.com
+i4.ytimg.com
+i9.ytimg.com
+yt3.ggpht.com
+i.vimeocdn.com
+
+# =============================
+# Whole search engines (OFF)
+# Remove the # to block text search too
+# =============================
+# google.com
+# google.de
+# bing.com
+# duckduckgo.com
+# startpage.com
+# ecosia.org
+# qwant.com
+# search.brave.com
+# yahoo.com
+# baidu.com

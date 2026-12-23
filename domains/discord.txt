@@ -1,0 +1,16 @@
+# =============================================================
+# Discord image and video CDN
+# Covers attachments, avatars, server icons, banners, emojis,
+# stickers, and link previews. Friends' pictures will not show.
+# =============================================================
+cdn.discordapp.com
+media.discordapp.net
+images-ext-1.discordapp.net
+images-ext-2.discordapp.net
+
+# =============================================================
+# GIFs embedded in Discord messages (Tenor)
+# =============================================================
+media.tenor.com
+c.tenor.com
+media1.tenor.com

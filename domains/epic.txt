@@ -1,0 +1,10 @@
+# =============================================================
+# Epic Games Store: store artwork, screenshots and trailers
+# (game downloads, the launcher and epicgames.com are not blocked)
+# =============================================================
+cdn1.epicgames.com
+cdn2.unrealengine.com
+cdn3.unrealengine.com
+cdn4.unrealengine.com
+media.epicgames.com
+store-content.ak.epicgames.com

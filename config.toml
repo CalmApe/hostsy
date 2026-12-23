@@ -1,0 +1,8 @@
+# Each entry is put in front of every domain, e.g. "m" -> m.example.com
+subdomains = [
+    "www", "www2", "m", "mobile", "amp", "app", "api",
+    "cdn", "static", "assets", "media",
+    "img", "image", "images", "i",
+    "video", "videos", "v",
+    "community", "forum", "forums", "blog", "news",
+]

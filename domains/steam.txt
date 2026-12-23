@@ -1,0 +1,51 @@
+# =============================================================
+# Steam Community: profiles, discussions, screenshots, workshop
+# =============================================================
+steamcommunity.com
+steamcommunity-a.akamaihd.net
+community.akamai.steamstatic.com
+community.cloudflare.steamstatic.com
+community.fastly.steamstatic.com
+
+# =============================================================
+# Steam Store: store pages, capsule art, screenshots, trailers
+# =============================================================
+store.steampowered.com
+store.akamai.steamstatic.com
+store.cloudflare.steamstatic.com
+store.fastly.steamstatic.com
+cdn.akamai.steamstatic.com
+cdn.cloudflare.steamstatic.com
+cdn.fastly.steamstatic.com
+cdn.edgecast.steamstatic.com
+
+# =============================================================
+# Steam shared assets (library, shop, and news images)
+# =============================================================
+shared.akamai.steamstatic.com
+shared.cloudflare.steamstatic.com
+shared.fastly.steamstatic.com
+
+# =============================================================
+# Steam videos (trailers, game movies, store and library videos)
+# =============================================================
+video.akamai.steamstatic.com
+video.cloudflare.steamstatic.com
+video.fastly.steamstatic.com
+steamvideo-a.akamaihd.net
+steamvideo-a.akamaihd.net.edgekey.net
+
+# =============================================================
+# User-uploaded images and avatars
+# =============================================================
+steamusercontent.com
+images.steamusercontent.com
+steamuserimages-a.akamaihd.net
+avatars.akamai.steamstatic.com
+avatars.cloudflare.steamstatic.com
+avatars.fastly.steamstatic.com
+
+# =============================================================
+# Other Steam image CDNs
+# =============================================================
+steamcdn-a.akamaihd.net
