@@ -41,6 +41,7 @@ steamvideo-a.akamaihd.net.edgekey.net
 steamusercontent.com
 images.steamusercontent.com
 steamuserimages-a.akamaihd.net
+avatars.steamstatic.com
 avatars.akamai.steamstatic.com
 avatars.cloudflare.steamstatic.com
 avatars.fastly.steamstatic.com
