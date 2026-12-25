@@ -1,0 +1,50 @@
+# Spotify blocklist: images, video, embeds and previews
+# Hosts-file blocking cannot remove everything inside other apps:
+# - Text such as song, artist and "Listening to Spotify" status stays.
+# - Link preview thumbnails that Discord serves through its own proxy may stay.
+
+# Images
+i.scdn.co                              # album, artist and profile art, incl. Discord status
+mosaic.scdn.co                         # playlist collage covers
+o.scdn.co                              # unverified
+pl.scdn.co                             # unverified
+t.scdn.co
+misc.scdn.co
+dailymix-images.scdn.co
+newjams-images.scdn.co
+seeded-session-images.scdn.co
+charts-images.scdn.co
+lineup-images.scdn.co
+merch-img.scdn.co
+image-cdn-ak.spotifycdn.com
+image-cdn-fa.spotifycdn.com
+blend-playlist-covers.spotifycdn.com
+mixed-media-images.spotifycdn.com
+seed-mix-image.spotifycdn.com
+thisis-images.spotifycdn.com
+wrapped-images.spotifycdn.com
+pickasso.spotifycdn.com
+daylist.spotifycdn.com
+lexicon-assets.spotifycdn.com
+misc.spotifycdn.com
+concerts.spotifycdn.com
+
+# Video
+canvaz.scdn.co                         # Canvas looping videos
+video-fa.scdn.co
+video-akpcw.spotifycdn.com
+video-ak.cdn.spotify.com
+video-fa.cdn.spotify.com               # unverified
+video-fa-b.cdn.spotify.com             # unverified
+video4-ak.spotify.com                  # unverified
+video-ak-cdn-spotify-com.akamaized.net     # unverified
+video-akpcw-cdn-spotify-com.akamaized.net  # unverified
+
+# Other distractions
+embed-cdn.spotifycdn.com               # assets for the embedded player
+p.scdn.co                              # audio previews and some images
+podz-content.spotifycdn.com            # podcast preview clips
+
+# Not blocked because it is also the web player. To block the embedded
+# player in Discord and other sites completely, remove the # below.
+# open.spotify.com
